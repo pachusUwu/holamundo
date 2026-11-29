@@ -5,6 +5,7 @@
   Profesor: Prof. York
   Archivo: main.cpp
   Estudiante: Ian Quiroga - 5to 3ra
+  GitHub: pachusUwu (nombre visible: IanQuiroga)
   Objetivo: Compilar y ejecutar nuestro primer programa de consola en C++.
   ====================================================================
 */

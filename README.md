@@ -8,6 +8,8 @@ Configuración del entorno de desarrollo para C++ en Windows y primer programa d
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Entorno configurado
 
 | Componente | Detalle |

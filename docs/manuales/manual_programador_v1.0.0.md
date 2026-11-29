@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual explica cómo preparar el entorno de desarrollo (VS Code + MSYS2/GCC), cómo está organizado el proyecto **holamundo** y cómo compilarlo, ejecutarlo y modificarlo. Sirve como guía de referencia para configurar cualquier PC del grupo.
