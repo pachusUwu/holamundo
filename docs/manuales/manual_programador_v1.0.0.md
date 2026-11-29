@@ -81,6 +81,6 @@ g++ src/main.cpp -o src/holamundo.exe
 
 # 7. Guía de mantenimiento
 
-- Cada integrante debe figurar en la salida por pantalla (regla anticopia).
+- El nombre del estudiante debe figurar en la salida por pantalla (regla anticopia).
 - No subir ejecutables al repositorio: el `.gitignore` excluye `*.exe`.
 - Mantener el punto de entrada siempre en `src/main.cpp`.

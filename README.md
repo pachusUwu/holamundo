@@ -4,11 +4,9 @@ Configuración del entorno de desarrollo para C++ en Windows y primer programa d
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-- Ian Quiroga – compilador, Path y código
-- Santino Laudati – investigación de IDEs e informe APA
-- Dante Iglesias – extensiones, capturas y repositorio
+Ian Quiroga – 5.º 3.ª
 
 ## Entorno configurado
 

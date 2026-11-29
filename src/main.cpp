@@ -4,7 +4,7 @@
   Curso: 5° año 3°
   Profesor: Prof. York
   Archivo: main.cpp
-  Grupo: Ian Quiroga, Santino Laudati y Dante Iglesias
+  Estudiante: Ian Quiroga - 5to 3ra
   Objetivo: Compilar y ejecutar nuestro primer programa de consola en C++.
   ====================================================================
 */
@@ -19,9 +19,7 @@ int main() {
     // ====================================================================
     cout << "=====================================================" << endl;
     cout << "   Hola Mundo! Bienvenido al Taller de LPR 2026.     " << endl;
-    cout << "   Estudiante: Ian Quiroga                           " << endl;
-    cout << "   Estudiante: Santino Laudati                       " << endl;
-    cout << "   Estudiante: Dante Iglesias                        " << endl;
+    cout << "   Estudiante: Ian Quiroga - 5to 3ra                 " << endl;
     cout << "=====================================================" << endl;
 
     return 0; // Le indica al sistema operativo Windows que el programa finalizo con exito (codigo 0)
