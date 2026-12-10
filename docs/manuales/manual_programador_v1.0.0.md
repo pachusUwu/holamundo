@@ -19,12 +19,14 @@ Este manual explica cómo preparar el entorno de desarrollo (VS Code + MSYS2/GCC
 
 ## 2.1 Compilador (MSYS2 – UCRT64)
 
-1. Descargar e instalar MSYS2 desde https://www.msys2.org/ en `C:\msys64`.
-2. En la terminal **MSYS2 UCRT64** ejecutar:
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `holamundo` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
 
-```bash
-pacman -Syu
-pacman -S mingw-w64-ucrt-x86_64-gcc
+1. Descargar e instalar MSYS2 desde https://www.msys2.org/ en `C:\msys64`.
+2. En la terminal integrada de VS Code (**Ctrl + Ñ**) ejecutar:
+
+```powershell
+C:\msys64\usr\bin\bash.exe -lc "pacman -Syu --noconfirm"
+C:\msys64\usr\bin\bash.exe -lc "pacman -S --noconfirm mingw-w64-ucrt-x86_64-gcc"
 ```
 
 3. Agregar `C:\msys64\ucrt64\bin` a la variable de entorno **Path** de Windows.

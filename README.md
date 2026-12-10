@@ -23,6 +23,8 @@ Repositorio en GitLab: https://gitlab.com/pachusUwu/holamundo.git
 
 ## Compilar y ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `holamundo` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ src/main.cpp -o src/holamundo.exe
 .\src\holamundo.exe
